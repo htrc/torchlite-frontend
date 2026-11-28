@@ -39,7 +39,8 @@ export async function getWorksetData(dashboardId: any, dataType: string, filtere
 }
 
 export async function getIdplist() {
-  return defaultAxios
+  return idpList;
+/*  return defaultAxios
     .get('https://analytics.hathitrust.org/idplist')
     .then((response) => {
       return response.data;
@@ -49,5 +50,5 @@ export async function getIdplist() {
 
       // If there's an error, load the local JSON file as a fallback
       return idpList;
-    });
+    });*/
 }
