@@ -96,7 +96,7 @@ function AuthModal({ isOpen, onClose }: any) {
         'keycloak',
         { callbackUrl: '/' },
         {
-          kc_idp_hint: 'cilogon',
+          kc_idp_hint: 'oidc',
           idphint: selected.value
         }
       ).then((res: any) => {
